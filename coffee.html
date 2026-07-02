@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random color generator</title>
+    <link rel="stylesheet" href="coffeedesign.css" />
+  </head>
+  <body>
+    <div class="random-color-generator-container">
+      <div class="hex-color-container">
+        <p class="hex-color-value">#ffffff<p class="copy-hex">📋</p><p>
+        <button class="hex-btn">Create Hex color</button>
+      </div>
+
+   <!-- RGB starts here -->
+      <div class="rgb-color-container">
+        <p class="rgb-color-value">rgb(255, 228, 196)<p class="copy-rgb">📋</p></p>
+        <div>
+          <label>Red</label>
+          <input
+            type="range"
+            min="0"
+            max="225"
+            value="0"
+            id="red"
+          />
+        </div>
+        <div>
+          <label>Green</label>
+          <input
+            type="range"
+            min="0"
+            max="225"
+            value="0"
+            id="Green"
+          />
+        </div>
+        <div>
+          <label>Blue</label>
+          <input
+            type="range"
+            min="0"
+            max="225"
+            value="0"
+            id="Blue"
+          />
+        </div>
+        <button id="rgb-btn">Create RGB color</button>
+      </div>
+    </div>
+    <script src="coffeemain.js"></script>
+  </body>
+</html>
